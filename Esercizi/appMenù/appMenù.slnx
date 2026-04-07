@@ -1,3 +1,10 @@
 <Solution>
+  <Folder Name="/Basi/" />
+  <Folder Name="/OOP/" />
+  <Folder Name="/OOP/Progetto 1/">
+    <Project Path="../Esempi/Esempi.csproj" Id="b39e75f5-176e-41eb-a061-9bb6f14819a2" />
+    <Project Path="../Models/Models.csproj" Id="e10794c3-f6bb-4022-9408-1bca52704cbd" />
+    <Project Path="../Stampa/Stampa.csproj" Id="e6a73868-6789-43a7-a728-64700b889890" />
+  </Folder>
   <Project Path="appMenù.csproj" />
 </Solution>
