@@ -11,15 +11,14 @@
  * 
 */
 
-
-
-#region Variabili
-
 using System.ComponentModel.Design;
 using System.Globalization;
 using System.Runtime.ConstrainedExecution;
 using Microsoft.VisualBasic;
 using static System.Runtime.InteropServices.JavaScript.JSType;
+
+
+#region Variabili
 
 const int iMaxNumMenu = 9;
 const int iMaxNumMenuHelp = 5;
@@ -36,18 +35,6 @@ bool bStrVerfOk=false;
 string sStringaInp;
 string sStrVerfOk;
 char[] inverti;
-
-/*Dictionary<int, string> menu = new Dictionary<int, string>()
-{
-	{0, " 0. Ricarica Menù         "},
-	{1, " 1. Inverti Stringa       "},
-	{2, " 2. Verifica Data         "},
-	{3, " 3. Punto di una Retta    "},
-	{4, " 4. Calcola Retta         "},
-	{5, " 5. Hrlp Funzioni         "},
-	{9, " 9. Fine Sessione         "}
-};
-*/
 
 #endregion
 
@@ -86,19 +73,7 @@ static void creaMenu () {
 	Console.ForegroundColor = ConsoleColor.Blue;
 	Console.WriteLine("================================");
 	Console.ResetColor();	
-	//Console.WriteLine("================================");
-	//Console.WriteLine("======= MENU' PRINCIPALE =======");
-	//Console.WriteLine("================================");
-	//Console.WriteLine("=== 0. Ricarica Menù         ===");
-	//Console.WriteLine("=== 1. Inverti Striga        ===");
-	//Console.WriteLine("=== 2. Verifica Data         ===");
-	//Console.WriteLine("=== 3. Punto di una Retta    ===");
-	//Console.WriteLine("=== 4. Calcola Retta         ===");
-	//Console.WriteLine("================================");
-	//Console.WriteLine("=== 5. Help Funzioni         ===");
-	//Console.WriteLine("=== 9. Fine Sessione         ===");
-	//Console.WriteLine("================================");
-	//Console.WriteLine("================================");
+
 }//end creaMenu
 
 // Funzione dicCreazione Menù Help
@@ -169,7 +144,6 @@ static string invertiStinga(string sStrIn,out bool bStrOk, out string sStrOut)
 
 // Funzione di controllo del Menù di scelta
 //end controlliScelta
-
 //Funzione di controllo del Menù di Help
 //end controlliSceltaMenu
 
