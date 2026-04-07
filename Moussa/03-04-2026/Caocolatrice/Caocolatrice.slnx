@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../CalcolatriceEvol/CalcolatriceEvol.csproj" />
+  <Project Path="Caocolatrice.csproj" />
+</Solution>

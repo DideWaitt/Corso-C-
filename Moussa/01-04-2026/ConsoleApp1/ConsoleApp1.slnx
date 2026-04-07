@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" />
+  <Project Path="DataType/DataType.csproj" Id="af234422-6487-42b6-9193-a80ad8645ec8" />
+</Solution>

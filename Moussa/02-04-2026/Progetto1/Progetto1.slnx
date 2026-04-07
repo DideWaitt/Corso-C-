@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" />
+  <Project Path="DataType/DataType.csproj" />
+  <Project Path="EsempioTipiDatiConcatenazione/EsempioTipiDatiConcatenazione.csproj" Id="9c1c141f-a912-48e2-b992-a3d913f0975b" />
+  <Project Path="Esercizio2_02042026/Esercizio2_02042026.csproj" Id="f0bf53bd-90e0-4f69-911f-38bea4a85db4" />
+  <Project Path="inoUtente_02042026/inoUtente_02042026.csproj" Id="b667abc9-1b3d-4c88-b0f2-ef445e79874f" />
+</Solution>
