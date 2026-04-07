@@ -1,3 +1,10 @@
 <Solution>
+  <Folder Name="/InteractiveMenuApp/" />
+  <Folder Name="/InteractiveMenuApp/MVVM/">
+    <Project Path="../Models/Models.csproj" Id="bdbf20c8-ff91-420e-bfd8-90cc5f41b74f" />
+    <Project Path="../Services/Services.csproj" Id="f8098358-3efc-4e63-be86-cbe600c3202f" />
+    <Project Path="../ViewModels/ViewModels.csproj" Id="23ede1b6-ffa9-4e66-8286-5c1814799e93" />
+    <Project Path="../Views/Views.csproj" Id="bdd99bf2-df93-4a46-898d-3ae38a24edff" />
+  </Folder>
   <Project Path="appMenù.csproj" />
 </Solution>
