@@ -1,0 +1,269 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "ConsumaApiEsterna",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/MiaApi/InviaFiles": {
+      "post": {
+        "tags": [
+          "MiaApi"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/RispostaInvio"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RispostaInvio"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RispostaInvio"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/MiaApi/CaricaFiles": {
+      "post": {
+        "tags": [
+          "MiaApi"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/DatiPerAPIEsternaCaricaFiles"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DatiPerAPIEsternaCaricaFiles"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DatiPerAPIEsternaCaricaFiles"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/MiaApi/Sinistro": {
+      "get": {
+        "tags": [
+          "MiaApi"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/DettaglioSinistro"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DettaglioSinistro"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DettaglioSinistro"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Assicurato": {
+        "type": "object",
+        "properties": {
+          "nome": {
+            "type": "string",
+            "nullable": true
+          },
+          "cognome": {
+            "type": "string",
+            "nullable": true
+          },
+          "codice_fiscale": {
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "tel": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Controparte": {
+        "type": "object",
+        "properties": {
+          "nome": {
+            "type": "string",
+            "nullable": true
+          },
+          "cognome": {
+            "type": "string",
+            "nullable": true
+          },
+          "codice_fiscale": {
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "tel": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "DatiPerAPIEsternaCaricaFiles": {
+        "type": "object",
+        "properties": {
+          "statuscode": {
+            "type": "string",
+            "nullable": true
+          },
+          "messaggio": {
+            "type": "string",
+            "nullable": true
+          },
+          "filesCaricati": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/FilesCaricati"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "DettaglioSinistro": {
+        "type": "object",
+        "properties": {
+          "sinistro": {
+            "$ref": "#/components/schemas/Sinistro"
+          },
+          "assicurato": {
+            "$ref": "#/components/schemas/Assicurato"
+          },
+          "controparte": {
+            "$ref": "#/components/schemas/Controparte"
+          },
+          "veicolo": {
+            "$ref": "#/components/schemas/Veicolo"
+          },
+          "luogo": {
+            "type": "string",
+            "nullable": true
+          },
+          "dinamica": {
+            "type": "string",
+            "nullable": true
+          },
+          "danni": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "FilesCaricati": {
+        "type": "object",
+        "properties": {
+          "nomefile": {
+            "type": "string",
+            "nullable": true
+          },
+          "tipo": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RispostaInvio": {
+        "type": "object",
+        "properties": {
+          "successo": {
+            "type": "boolean"
+          },
+          "messaggio": {
+            "type": "string",
+            "nullable": true
+          },
+          "filesInviati": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Sinistro": {
+        "type": "object",
+        "properties": {
+          "numero": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "data": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Veicolo": {
+        "type": "object",
+        "properties": {
+          "targa": {
+            "type": "string",
+            "nullable": true
+          },
+          "descrizione": {
+            "type": "string",
+            "nullable": true
+          },
+          "anno": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

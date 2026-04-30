@@ -1,0 +1,6 @@
+@ConsumaApiEsterna_HostAddress = http://localhost:5123
+
+GET {{ConsumaApiEsterna_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
