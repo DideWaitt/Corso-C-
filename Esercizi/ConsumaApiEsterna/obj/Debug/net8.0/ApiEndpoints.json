@@ -1,0 +1,62 @@
+[
+  {
+    "ContainingType": "ConsumaApiEsterna.Controllers.MiaApiController",
+    "Method": "CaricaFiles",
+    "RelativePath": "api/MiaApi/CaricaFiles",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "ConsumaApiEsterna.Models.DatiPerAPIEsternaCaricaFiles",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ConsumaApiEsterna.Controllers.MiaApiController",
+    "Method": "InviaFiles",
+    "RelativePath": "api/MiaApi/InviaFiles",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "ConsumaApiEsterna.Models.RispostaInvio",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ConsumaApiEsterna.Controllers.MiaApiController",
+    "Method": "LeggiSinistro",
+    "RelativePath": "api/MiaApi/Sinistro",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "ConsumaApiEsterna.Models.DettaglioSinistro",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
