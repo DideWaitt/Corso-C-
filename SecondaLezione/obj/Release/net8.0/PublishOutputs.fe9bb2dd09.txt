@@ -1,0 +1,12 @@
+C:\Corso C#\Esercizi\Progetti API\SecondaLezione\obj\Release\net8.0\PubTmp\Out\SecondaLezione.exe
+C:\Corso C#\Esercizi\Progetti API\SecondaLezione\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+C:\Corso C#\Esercizi\Progetti API\SecondaLezione\obj\Release\net8.0\PubTmp\Out\appsettings.json
+C:\Corso C#\Esercizi\Progetti API\SecondaLezione\obj\Release\net8.0\PubTmp\Out\dotnet-tools.json
+C:\Corso C#\Esercizi\Progetti API\SecondaLezione\obj\Release\net8.0\PubTmp\Out\SecondaLezione.dll
+C:\Corso C#\Esercizi\Progetti API\SecondaLezione\obj\Release\net8.0\PubTmp\Out\SecondaLezione.deps.json
+C:\Corso C#\Esercizi\Progetti API\SecondaLezione\obj\Release\net8.0\PubTmp\Out\SecondaLezione.runtimeconfig.json
+C:\Corso C#\Esercizi\Progetti API\SecondaLezione\obj\Release\net8.0\PubTmp\Out\SecondaLezione.pdb
+C:\Corso C#\Esercizi\Progetti API\SecondaLezione\obj\Release\net8.0\PubTmp\Out\Microsoft.OpenApi.dll
+C:\Corso C#\Esercizi\Progetti API\SecondaLezione\obj\Release\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+C:\Corso C#\Esercizi\Progetti API\SecondaLezione\obj\Release\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Corso C#\Esercizi\Progetti API\SecondaLezione\obj\Release\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll
